@@ -1,1 +1,6 @@
 /*  your css code here. If applicable */
+
+function changetext(){
+	let meta = document.getElementById("status");
+	meta.outerHTML = "<h1>Enter the Metaverse</h1>";
+}
